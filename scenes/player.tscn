@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://bu23oc575shsw"]
+
+[ext_resource type="Texture2D" uid="uid://d2wdqefd44kbd" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_crouch 2.png" id="1_l71n6"]
+[ext_resource type="Texture2D" uid="uid://cbdiyl6uefl3f" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_crouch 3.png" id="2_ke2ow"]
+[ext_resource type="Texture2D" uid="uid://b4v1qf27nau2p" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_crouchdash 1.png" id="3_ujl30"]
+[ext_resource type="Texture2D" uid="uid://0cnqmgwaalkm" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_crouchdash 2.png" id="4_31cv2"]
+[ext_resource type="Texture2D" uid="uid://ufcueemfk7jg" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_idle 1.png" id="5_pf23h"]
+[ext_resource type="Texture2D" uid="uid://cj7w0kinj778v" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_idle 2.png" id="6_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://chv6ostmfy2hd" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_idle 3.png" id="7_wqfne"]
+[ext_resource type="Texture2D" uid="uid://besbd2axetgs6" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_idle 4.png" id="8_wnwbv"]
+[ext_resource type="Texture2D" uid="uid://b06uf5y15y6an" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_idle 5.png" id="9_gl8cc"]
+[ext_resource type="Texture2D" uid="uid://bf8jjxq8hg2wi" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_idle 6.png" id="10_487ah"]
+[ext_resource type="Texture2D" uid="uid://bg61noc4ffpg6" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_jump 1.png" id="11_md1ol"]
+[ext_resource type="Texture2D" uid="uid://buo4n5b04f0lm" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_jump 2.png" id="12_bj30b"]
+[ext_resource type="Texture2D" uid="uid://1vbidbg6heaa" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_jump 3.png" id="13_jc3p3"]
+[ext_resource type="Texture2D" uid="uid://dou6bon0gamt8" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 01.png" id="14_hax0n"]
+[ext_resource type="Texture2D" uid="uid://bmbffg6jlmx6m" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 02.png" id="15_t4otl"]
+[ext_resource type="Texture2D" uid="uid://krkb8hf26pma" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 03.png" id="16_j2b1d"]
+[ext_resource type="Texture2D" uid="uid://m14dde03cpge" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 04.png" id="17_cs1tg"]
+[ext_resource type="Texture2D" uid="uid://cwjwntrfwh64b" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 05.png" id="18_2dvfe"]
+[ext_resource type="Texture2D" uid="uid://tq3xevb57788" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 06.png" id="19_giy8y"]
+[ext_resource type="Texture2D" uid="uid://7idqo33fcutb" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 07.png" id="20_fdfoy"]
+[ext_resource type="Texture2D" uid="uid://c5xes7jjyyy2r" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 08.png" id="21_hhpqf"]
+[ext_resource type="Texture2D" uid="uid://d4bqfhf7wj1hv" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 09.png" id="22_g5jhy"]
+[ext_resource type="Texture2D" uid="uid://bff8u8uht0cv2" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 10.png" id="23_holxr"]
+[ext_resource type="Texture2D" uid="uid://6tc8c27lr5b0" path="res://scenes/Ninja Files/Ninja PNG/No Sword/SNinja_nosword_run 11.png" id="24_mx1m4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4gjji"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_l71n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ke2ow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_pf23h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dt7fs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wqfne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_wnwbv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gl8cc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_487ah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_md1ol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bj30b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_jc3p3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_hax0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_t4otl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_j2b1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_cs1tg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_2dvfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_giy8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_fdfoy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_hhpqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_g5jhy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_holxr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_mx1m4")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Player" type="Node2D" unique_id=718758274]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2062514508]
+sprite_frames = SubResource("SpriteFrames_4gjji")
+animation = &"idle"
+frame = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1237602521]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1483973248]
