@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c0bab61q0w7i"]
+
+[ext_resource type="PackedScene" uid="uid://bu23oc575shsw" path="res://scenes/player.tscn" id="1_38yc0"]
+[ext_resource type="PackedScene" uid="uid://d0jxovghm62u8" path="res://node_2d.tscn" id="2_fofut"]
+
+[node name="Tilemap" type="Node2D" unique_id=93634702]
+
+[node name="Player" parent="." unique_id=718758274 instance=ExtResource("1_38yc0")]
+light_mask = 1023
+visibility_layer = 1023
+position = Vector2(144, 408)
+scale = Vector2(0.5, 0.5)
+
+[node name="Node2D" parent="." unique_id=1568215199 instance=ExtResource("2_fofut")]
